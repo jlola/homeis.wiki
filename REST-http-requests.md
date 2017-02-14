@@ -121,13 +121,14 @@ OK
 GET http://192.168.88.209:81/api/connectors
 
 **Response:**
-`[`
-    `{`
-        `"Name": "modbus",`
-        `"Driver": "MODBUS",`
-        `"Port": "/dev/ttyUSB0"`
-    `}`
-`]`
+[
+    {
+        "Name": "modbus",
+        "Driver": "MODBUS",
+        "Port": "/dev/ttyUSB0"
+    }
+]
+
 ================================================================================================
 Descr: Cteni ze zarizeni {devaddress} bazova adresa:{base}, pocet registru: {count}
 connector name bude v dropdownlistu, devaddres - zadas adresu - numberbox, base - number box- pocatecni adresa registru, pocet registru ktery chces cist

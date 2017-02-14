@@ -175,12 +175,9 @@ Zapise hodnotu 10 na adresu 0 zarizeni s adresou 1
 
 
 
-=====================================================================
-Expressions
-=====================================================================
+#Expressions
 
-http://192.168.88.209:81/api/expression/{expressionid}/
-
+`http://192.168.88.209:81/api/expression/{expressionid}/`
 PUT /api/expression/09cb0549-6df2-4998-8899-dfdafff303de
 
 {"parentId":"2144bf01-e768-4d0c-a57f-e615174f54a6","id":"09cb0549-6df2-4998-8899-dfdafff303de","expression":"\nif PA5==true then\n\tPA5 = false\n  \tPA3 = true\n else \n  PA5 = true\n  PA3 = false\n  end\nsleep(1)","running":"1","description":"","name":"negace","errormessage":"","NodeName":"expression"}

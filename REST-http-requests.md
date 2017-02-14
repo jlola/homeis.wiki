@@ -133,45 +133,6 @@ Params:
 **Response:**
 OK
 
-
-
-
-**Request:**
-GET http://192.168.88.209:81/api/modbus/registers/{connectorname}/{devaddress}/{base}/{count}
-
-Example:
-GET http://192.168.88.209:81/api/modbus/registers/modbus/1/0/10
-Precte 10 hodnot s pocatecni adresou 0 ze zarizeni s adresou 1 z connectoru modbus
-
-**Response:**
-Struktura odpovida excelu (1. registr je adresa modulu):
-[
-    6,
-    3,
-    10,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-]
-
-Error: Bad request 400
-
-
-Descr: Zapis do zarizeni {devaddress} bazova adresa:{base}, hodnota registru: {value}
-connector name bude v dropdownlistu, devaddres - numberbox - zadas adresu, base - number box- pocatecni adresa registru, value - zapisovana hodnota
-
-
-**Request:**
-PUT http://192.168.88.209:81/api/modbus/registers/{connectorname}/{devaddress}/{base}/{value}
-
-Example:
-PUT http://192.168.88.209:81/api/modbus/registers/modbus/1/0/10
-Zapise hodnotu 10 na adresu 0 zarizeni s adresou 1
-
 #Expressions
 
 `http://192.168.88.209:81/api/expression/{expressionid}/`

@@ -21,8 +21,8 @@ GET http://192.168.88.209:81/api/connectors
 Reads from device {devaddress} base address:{base}, registers count: {count}
 
 **Request**
-`GET http://192.168.88.209:81/api/modbus/registers/<driver_name>/<device_address>/<start_position>/<count registers>`
-GET http://192.168.88.209:81/api/modbus/registers/modbus/2/0/10
+* `GET http://192.168.88.209:81/api/modbus/registers/<driver_name>/<device_address>/<start_position>/<count registers>`
+* GET http://192.168.88.209:81/api/modbus/registers/modbus/2/0/10
 
 
 

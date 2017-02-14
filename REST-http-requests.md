@@ -8,6 +8,7 @@ http://192.168.88.209:81/api/modbus/registers/modbus/2/0/52
 
 ## Write to registers
 
+**Request**
 `http://192.168.88.209:81/api/modbus/registers/<driver_name>/<device_address>/<register_position>/<value>`
 http://192.168.88.209:81/api/modbus/registers/modbus/3/3/1
 
@@ -38,15 +39,13 @@ GET http://192.168.88.209:81/api/folder/allitems
     }
 ]
 
-================================================================================================
 
 **Request:**
 POST http://192.168.88.209:81/api/folder
 data: {type: null, name: "subtest2", parentId: "9033b8ed-4cb0-4d55-82dc-b5332aaafb71"}
 
 **Response:**
-`ok`
-================================================================================================
+ok
 
 Request:
 GET http://192.168.88.209:81/api/folder/9033b8ed-4cb0-4d55-82dc-b5332aaafb71
@@ -61,7 +60,6 @@ Response:
     }
 ]
 
-================================================================================================
 **Request:**
 GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
 
@@ -91,7 +89,7 @@ GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
     }
 ]
 
-================================================================================================
+
 **Request:**
 
 POST http://192.168.88.209:81/api/onewiredevices/
@@ -107,7 +105,7 @@ params:
 ]
 
 
-================================================================================================
+
 **Request:**
 POST http://192.168.88.209:81/api/onewiredevices/devvalue/
 
@@ -116,7 +114,7 @@ Params:
 
 **Response:**
 OK
-================================================================================================
+
 **Request:**
 GET http://192.168.88.209:81/api/connectors
 
@@ -129,7 +127,7 @@ GET http://192.168.88.209:81/api/connectors
     }
 ]
 
-================================================================================================
+
 Descr: Cteni ze zarizeni {devaddress} bazova adresa:{base}, pocet registru: {count}
 connector name bude v dropdownlistu, devaddres - zadas adresu - numberbox, base - number box- pocatecni adresa registru, pocet registru ktery chces cist
 
@@ -159,8 +157,6 @@ Struktura odpovida excelu (1. registr je adresa modulu):
 Error: Bad request 400
 
 
-
-================================================================================================
 Descr: Zapis do zarizeni {devaddress} bazova adresa:{base}, hodnota registru: {value}
 connector name bude v dropdownlistu, devaddres - numberbox - zadas adresu, base - number box- pocatecni adresa registru, value - zapisovana hodnota
 
@@ -172,9 +168,6 @@ Example:
 PUT http://192.168.88.209:81/api/modbus/registers/modbus/1/0/10
 Zapise hodnotu 10 na adresu 0 zarizeni s adresou 1
 
-
-
-
 #Expressions
 
 `http://192.168.88.209:81/api/expression/{expressionid}/`
@@ -185,10 +178,11 @@ PUT /api/expression/09cb0549-6df2-4998-8899-dfdafff303de
 POST http://192.168.88.209:81/api/expression/09cb0549-6df2-4998-8899-dfdafff303de/
 PUT http://192.168.88.209:81/api/expression/09cb0549-6df2-4998-8899-dfdafff303de/
 
-Resp: 200 OK
+Response: 
+200 OK
 
 Test expression:
---------------------
+
 Jednorazove spusteni vyrazu ( do konce fce nebo volani sleep)
 GET api/expression/run/{id}
 Response: 200OK
@@ -198,6 +192,6 @@ BadResponse: 403
 }
 
 Vsechny expresions v adresari
--------------------------------------------
+
 GET /api/expression/folder/{folderId}
 

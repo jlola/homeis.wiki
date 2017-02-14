@@ -22,7 +22,25 @@ Reads from device {devaddress} base address:{base}, registers count: {count}
 
 **Request**
 `GET http://192.168.88.209:81/api/modbus/registers/<driver_name>/<device_address>/<start_position>/<count registers>`
-GET http://192.168.88.209:81/api/modbus/registers/modbus/2/0/52
+GET http://192.168.88.209:81/api/modbus/registers/modbus/2/0/10
+
+**Response:**
+[
+    6,
+    3,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+]
+
+Error: Bad request 400
+
+
 
 ## Write to registers
 
@@ -30,11 +48,15 @@ GET http://192.168.88.209:81/api/modbus/registers/modbus/2/0/52
 `PUT http://192.168.88.209:81/api/modbus/registers/<driver_name>/<device_address>/<register_position>/<value>`
 PUT http://192.168.88.209:81/api/modbus/registers/modbus/3/3/1
 
+Description: Write to device {devaddress} base address:{base}, new register value: {value}
+
+
 ## Add device to HomeIs
 
 **Request**
 `GET http://192.168.88.209:81/api/modbus/scan/<driver_name>/<device_address>`
 GET http://192.168.88.209:81/api/modbus/scan/modbus/3
+
 
 #Folders
 

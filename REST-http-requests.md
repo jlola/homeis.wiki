@@ -7,6 +7,11 @@ http://192.168.88.209:81/api/modbus/registers/<driver name>/<device address>/<st
 
 http://192.168.88.209:81/api/modbus/registers/modbus/2/0/52
 
+## Write to registers
+
+http://192.168.88.209:81/api/modbus/registers/<driver name>/<device address>/<register position>/<value>
+http://192.168.88.209:81/api/modbus/registers/modbus/3/3/1
+
 ## Add device to HomeIs
 
 **Request**

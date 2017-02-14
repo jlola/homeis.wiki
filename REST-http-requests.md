@@ -1,3 +1,21 @@
+# Modbus
+
+## Read registers
+
+**Request**
+http://192.168.88.209:81/api/modbus/registers/<driver name>/<device address>/<strat position>/<count registers>
+
+http://192.168.88.209:81/api/modbus/registers/modbus/2/0/52
+
+## Add device to HomeIs
+
+**Request**
+http://192.168.88.209:81/api/modbus/scan/<driver name>/<device address>
+
+http://192.168.88.209:81/api/modbus/scan/modbus/3
+
+
+## Read all items from folders
 
 **Request:**
 GET http://192.168.88.209:81/api/folder/allitems

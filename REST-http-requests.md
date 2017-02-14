@@ -23,11 +23,9 @@ Reads from device {devaddress} base address:{base}, registers count: {count}
 
 **Request**
 
->`GET http://192.168.88.209:81/api/modbus/registers/<driver_name>/<device_address>/<start_position>/<count registers>`
+`GET http://192.168.88.209:81/api/modbus/registers/<driver_name>/<device_address>/<start_position>/<count registers>`
 
 GET http://192.168.88.209:81/api/modbus/registers/modbus/2/0/10
-
-
 
 **Response:**
 [
@@ -45,11 +43,12 @@ GET http://192.168.88.209:81/api/modbus/registers/modbus/2/0/10
 
 Error: Bad request 400
 
-
 ## Write to registers
 
 **Request**
+
 `PUT http://192.168.88.209:81/api/modbus/registers/<driver_name>/<device_address>/<register_position>/<value>`
+
 PUT http://192.168.88.209:81/api/modbus/registers/modbus/3/3/1
 
 Description: Write to device {devaddress} base address:{base}, new register value: {value}
@@ -58,7 +57,9 @@ Description: Write to device {devaddress} base address:{base}, new register valu
 ## Add device to HomeIs
 
 **Request**
+
 `GET http://192.168.88.209:81/api/modbus/scan/<driver_name>/<device_address>`
+
 GET http://192.168.88.209:81/api/modbus/scan/modbus/3
 
 
@@ -67,9 +68,11 @@ GET http://192.168.88.209:81/api/modbus/scan/modbus/3
 ## Read all items from folders
 
 **Request:**
+
 GET http://192.168.88.209:81/api/folder/allitems
 
 **Response:**
+
 [
     {
         "name": "test",
@@ -85,13 +88,17 @@ GET http://192.168.88.209:81/api/folder/allitems
 
 
 **Request:**
+
 POST http://192.168.88.209:81/api/folder
-data: {type: null, name: "subtest2", parentId: "9033b8ed-4cb0-4d55-82dc-b5332aaafb71"}
+
+Params: {type: null, name: "subtest2", parentId: "9033b8ed-4cb0-4d55-82dc-b5332aaafb71"}
 
 **Response:**
+
 ok
 
 Request:
+
 GET http://192.168.88.209:81/api/folder/9033b8ed-4cb0-4d55-82dc-b5332aaafb71
 
 Response:
@@ -105,9 +112,11 @@ Response:
 ]
 
 **Request:**
+
 GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
 
 **Response:**
+
 [
     {
         "Name": "internitag",
@@ -139,6 +148,7 @@ GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
 POST http://192.168.88.209:81/api/onewiredevices/
 
 params:
+
 {"Name":"internidevice","Tags":[],"Internal":false}
 
 **Response:**
@@ -151,44 +161,43 @@ params:
 
 
 **Request:**
+
 POST http://192.168.88.209:81/api/onewiredevices/devvalue/
 
 Params:
+
 {"parentid":"b974e7b0-9ede-4f36-8b1a-ef335057fb50","name":"tag1","type":0,"logged":true,"internal":true,"unit":" °C","force":false,"direction":0,"IsEnabled":true,"oldvalue":null,"setOutputState":0,"error":true,"__ko_mapping__":{"ignore":[],"include":["_destroy"],"copy":[],"observe":[],"mappedProperties":{},"copiedProperties":{}}}
 
 **Response:**
+
 OK
 
 #Expressions
 
 `http://192.168.88.209:81/api/expression/{expressionid}/`
+
 PUT /api/expression/09cb0549-6df2-4998-8899-dfdafff303de
 
 {"parentId":"2144bf01-e768-4d0c-a57f-e615174f54a6","id":"09cb0549-6df2-4998-8899-dfdafff303de","expression":"\nif PA5==true then\n\tPA5 = false\n  \tPA3 = true\n else \n  PA5 = true\n  PA3 = false\n  end\nsleep(1)","running":"1","description":"","name":"negace","errormessage":"","NodeName":"expression"}
 
 POST http://192.168.88.209:81/api/expression/09cb0549-6df2-4998-8899-dfdafff303de/
-PUT http://192.168.88.209:81/api/expression/09cb0549-6df2-4998-8899-dfdafff303de/
 
 Response: 
 200 OK
 
 Test expression:
 
-Jednorazove spusteni vyrazu ( do konce fce nebo volani sleep)
+One time run of expression ( until call sleep or end of expression)
+
 GET api/expression/run/{id}
+
 Response: 200OK
+
 BadResponse: 403 
 {
 	Message: “Popis chyby + cislo radku”
 }
 
-Vsechny expresions v adresari
+All expression in directory
 
 GET /api/expression/folder/{folderId}
-
-
-***
-
-***
-
-***

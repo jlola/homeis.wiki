@@ -3,18 +3,18 @@
 ## Read registers
 
 **Request**
-`http://192.168.88.209:81/api/modbus/registers/<driver name>/<device address>/<strat position>/<count registers>`
+`http://192.168.88.209:81/api/modbus/registers/<driver_name>/<device_address>/<start_position>/<count registers>`
 http://192.168.88.209:81/api/modbus/registers/modbus/2/0/52
 
 ## Write to registers
 
-`http://192.168.88.209:81/api/modbus/registers/<driver name>/<device address>/<register position>/<value>`
+`http://192.168.88.209:81/api/modbus/registers/<driver_name>/<device_address>/<register_position>/<value>`
 http://192.168.88.209:81/api/modbus/registers/modbus/3/3/1
 
 ## Add device to HomeIs
 
 **Request**
-`http://192.168.88.209:81/api/modbus/scan/<driver name>/<device address>`
+`http://192.168.88.209:81/api/modbus/scan/<driver_name>/<device_address>`
 http://192.168.88.209:81/api/modbus/scan/modbus/3
 
 #Folders

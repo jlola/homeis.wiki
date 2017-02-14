@@ -14,6 +14,7 @@ GET http://192.168.88.209:81/api/connectors
     }
 ]
 
+
 `Description: `
 Reads from device {devaddress} base address:{base}, registers count: {count}
 

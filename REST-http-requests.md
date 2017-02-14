@@ -3,7 +3,7 @@
 ## Read registers
 
 **Request**
-http://192.168.88.209:81/api/modbus/registers/<driver name>/<device address>/<strat position>/<count registers>
+`http://192.168.88.209:81/api/modbus/registers/<driver name>/<device address>/<strat position>/<count registers>`
 
 http://192.168.88.209:81/api/modbus/registers/modbus/2/0/52
 

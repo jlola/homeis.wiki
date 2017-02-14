@@ -14,6 +14,7 @@ http://192.168.88.209:81/api/modbus/scan/<driver name>/<device address>
 
 http://192.168.88.209:81/api/modbus/scan/modbus/3
 
+#Folders
 
 ## Read all items from folders
 

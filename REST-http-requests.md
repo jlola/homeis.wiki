@@ -86,13 +86,13 @@ GET http://192.168.88.209:81/api/folder/allitems
     }
 ]
 
-## Write to folder
+## Create folder
 
 **Request:**
 
 POST http://192.168.88.209:81/api/folder
 
-Params: {type: null, name: "subtest2", parentId: "9033b8ed-4cb0-4d55-82dc-b5332aaafb71"}
+Params: {"type": null, "name": "subtest2", "parentId": "9033b8ed-4cb0-4d55-82dc-b5332aaafb71"}
 
 **Response:**
 

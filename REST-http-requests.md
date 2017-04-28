@@ -63,15 +63,15 @@ Description: Write to device {devaddress} base address:{base}, new register valu
 GET http://192.168.88.209:81/api/modbus/scan/modbus/3
 
 
-#Folders
+# Folders
 
 ## Read all items from folders
 
-**Request:**
+** Request: **
 
 GET http://192.168.88.209:81/api/folder/allitems
 
-**Response:**
+** Response: **
 
 [
     {
@@ -120,7 +120,7 @@ Response:
 
 GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
 
-**Response:**
+** Response: **
 
 [
     {
@@ -166,7 +166,7 @@ params:
 
 ## Create internal tag
 
-**Request:**
+** Request: **
 
 POST http://192.168.88.209:81/api/onewiredevices/devvalue/
 
@@ -178,7 +178,7 @@ Params:
 
 OK
 
-#Expressions
+# Expressions
 
 ## Create expression
 

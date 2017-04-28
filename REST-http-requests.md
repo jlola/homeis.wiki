@@ -88,15 +88,17 @@ GET http://192.168.88.209:81/api/folder/allitems
 
 ## Create folder
 
-**Request:**
+** Request: **
 
 POST http://192.168.88.209:81/api/folder
 
 Params: {"type": null, "name": "subtest2", "parentId": "9033b8ed-4cb0-4d55-82dc-b5332aaafb71"}
 
-**Response:**
+** Response: **
 
 ok
+
+## Read folder
 
 Request:
 
@@ -112,7 +114,9 @@ Response:
     }
 ]
 
-**Request:**
+## Read device info
+
+** Request: **
 
 GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
 
@@ -143,8 +147,9 @@ GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
     }
 ]
 
+## Create internal device
 
-**Request:**
+** Request: **
 
 POST http://192.168.88.209:81/api/onewiredevices/
 
@@ -152,14 +157,14 @@ params:
 
 {"Name":"internidevice","Tags":[],"Internal":false}
 
-**Response:**
+** Response: **
 [
     {
         "id": "b974e7b0-9ede-4f36-8b1a-ef335057fb50"
     }
 ]
 
-
+## Create internal tag
 
 **Request:**
 
@@ -175,7 +180,9 @@ OK
 
 #Expressions
 
-`http://192.168.88.209:81/api/expression/{expressionid}/`
+## Create expression
+
+http://192.168.88.209:81/api/expression/{expressionid}/`
 
 PUT /api/expression/09cb0549-6df2-4998-8899-dfdafff303de
 

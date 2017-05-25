@@ -67,11 +67,11 @@ GET http://192.168.88.209:81/api/modbus/scan/modbus/3
 
 ## Read all items from folders
 
-** Request: **
+**Request:**
 
 GET http://192.168.88.209:81/api/folder/allitems
 
-** Response: **
+**Response:**
 
 [
     {
@@ -88,13 +88,13 @@ GET http://192.168.88.209:81/api/folder/allitems
 
 ## Create folder
 
-** Request: **
+**Request:**
 
 POST http://192.168.88.209:81/api/folder
 
 Params: {"type": null, "name": "subtest2", "parentId": "9033b8ed-4cb0-4d55-82dc-b5332aaafb71"}
 
-** Response: **
+**Response:**
 
 ok
 
@@ -104,7 +104,7 @@ Request:
 
 GET http://192.168.88.209:81/api/folder/9033b8ed-4cb0-4d55-82dc-b5332aaafb71
 
-Response:
+**Response:**
 
 [
     {
@@ -116,11 +116,11 @@ Response:
 
 ## Read device info
 
-** Request: **
+**Request:**
 
 GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
 
-** Response: **
+**Response:**
 
 [
     {
@@ -149,7 +149,7 @@ GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
 
 ## Create internal device
 
-** Request: **
+**Request:**
 
 POST http://192.168.88.209:81/api/onewiredevices/
 
@@ -157,7 +157,7 @@ params:
 
 {"Name":"internidevice","Tags":[],"Internal":false}
 
-** Response: **
+**Response:**
 [
     {
         "id": "b974e7b0-9ede-4f36-8b1a-ef335057fb50"
@@ -166,7 +166,7 @@ params:
 
 ## Create internal tag
 
-** Request: **
+**Request:**
 
 POST http://192.168.88.209:81/api/onewiredevices/devvalue/
 

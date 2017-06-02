@@ -1,4 +1,3 @@
-Features
 ## Done
 ## Doing
 * https support
@@ -6,5 +5,4 @@ Features
 * add logic for user/password validation for changes
 * negation of binary tag api&logic
 ## Inventions
-* create/modified date to all items
-
+* created/modified date to all items

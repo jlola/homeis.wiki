@@ -1,4 +1,4 @@
-Port=82; #Server port
+`Port=82; #Server port
 
 UseHttps=true; #true - enabled https, false - enabled http
 
@@ -13,3 +13,4 @@ SerialPorts = (         {
                 Name="Simulator"
                 }
 );
+`

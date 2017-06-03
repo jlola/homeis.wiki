@@ -5,15 +5,22 @@
 GET https://192.168.88.209:82/api/logs
 
 **Response**
-[
-    "info20170531.txt",
-    "info20170601.txt",
-    "info20170602.txt",
-    "info20170603.txt"
-]
+`[`
+    `"info20170531.txt",`
+    `"info20170601.txt",`
+    `"info20170602.txt",`
+    `"info20170603.txt"`
+`]`
 
 ## Get log file
 
+**Request**
+GET https://192.168.88.209:82/api/logs/info20170531.txt
+
+**Response**
+{
+    "info20170603.txt":"log text"
+}
 
 # Modbus
 

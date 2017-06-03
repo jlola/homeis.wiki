@@ -18,7 +18,7 @@ GET https://192.168.88.209:82/api/logs
 **Request:**
 GET https://192.168.88.209:82/api/logs/info20170531.txt
 
-**Response**
+**Response:**
 {
     "info20170603.txt":"log text"
 }

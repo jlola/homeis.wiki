@@ -4,7 +4,8 @@
 **Request:**
 GET https://192.168.88.209:82/api/logs
 
-**Response**
+**Response:**
+
 `[`
     `"info20170531.txt",`
     `"info20170601.txt",`
@@ -14,7 +15,7 @@ GET https://192.168.88.209:82/api/logs
 
 ## Get log file
 
-**Request**
+**Request:**
 GET https://192.168.88.209:82/api/logs/info20170531.txt
 
 **Response**

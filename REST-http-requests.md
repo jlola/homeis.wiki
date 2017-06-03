@@ -1,3 +1,20 @@
+# Logs
+
+## List of log files
+**Request:**
+GET https://192.168.88.209:82/api/logs
+
+**Response**
+[
+    "info20170531.txt",
+    "info20170601.txt",
+    "info20170602.txt",
+    "info20170603.txt"
+]
+
+## Get log file
+
+
 # Modbus
 
 ## Read list of connectors

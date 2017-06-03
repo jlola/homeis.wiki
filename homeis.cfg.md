@@ -2,7 +2,7 @@
 
 `UseHttps=true;`
 
-#true - enabled https, false - enabled http`
+`#true - enabled https, false - enabled http`
 
 `#relative path to homeis dir`
 
@@ -10,7 +10,7 @@
 
 `https_cert="server.crt"`
 
-`SerialPorts = (         {`
+`    SerialPorts = (         {`
                 `Port="/dev/ttyUSB0"             #name of port`
                 `Driver="Modbus"                 #driver: Modbus over tty`
                 `Name="modbus"`

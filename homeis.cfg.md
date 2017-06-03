@@ -1,6 +1,8 @@
 `Port=82; #Server port`
 
-`UseHttps=true; #true - enabled https, false - enabled http`
+`UseHttps=true;`
+
+#true - enabled https, false - enabled http`
 
 `#relative path to homeis dir`
 

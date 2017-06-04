@@ -27,7 +27,6 @@ GET https://192.168.88.209:82/api/logs/info20170603.txt
 
 ## Read list of connectors
 
-
 **Request:**
 GET http://192.168.88.209:81/api/connectors
 

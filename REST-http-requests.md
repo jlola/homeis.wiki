@@ -94,11 +94,11 @@ GET http://192.168.88.209:81/api/modbus/scan/modbus/3
 GET https://192.168.88.209:82/api/onewiredevices
 
 **Response:**
-`[`
-    `{`
-        `"Name": "m6 disabled",`
-        `"Id": "61ce5d2f-bee3-4781-b6b4-b5e3e2675fe5",`
-        `"Enabled": false,`
+`[`    
+    `{`    
+        `"Name": "m6 disabled",`    
+        `"Id": "61ce5d2f-bee3-4781-b6b4-b5e3e2675fe5",`    
+        `"Enabled": false,`    
         `"Address": "6",`
         `"ConnectionName": "modbus",`
         `"Internal": false,`

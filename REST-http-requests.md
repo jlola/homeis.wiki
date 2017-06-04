@@ -99,43 +99,43 @@ GET https://192.168.88.209:82/api/onewiredevices
         `"Name": "m6 disabled",`    
         `"Id": "61ce5d2f-bee3-4781-b6b4-b5e3e2675fe5",`    
         `"Enabled": false,`    
-        `"Address": "6",`
-        `"ConnectionName": "modbus",`
-        `"Internal": false,`
-        `"Tags": [`
-            `{`
-                `"name": "-------",`
-                `"id": "d44fe510-105f-46e4-97bd-deaf17e7406f",`
-                `"NodeName": "value",`
-                `"address": "6.9",`
-                `"type": 4,`
-                `"direction": 0,`
-                `"value": "1",`
-                `"error": true,`
-                `"force": false,`
-                `"value": "1",`
-                `"unit": "",`
-                `"addressname": "-------",`
-                `"internal": false`
-            `},`
-            `{`
-                `"name": "-------",`
-                `"id": "9db24347-36ad-4ead-a59c-3ac658429590",`
-                `"NodeName": "value",`
-                `"address": "6.7",`
-                `"type": 4,`
-                `"direction": 0,`
-                `"value": "1",`
-                `"error": true,`
-                `"force": false,`
-                `"value": "1",`
-                `"unit": "",`
-                `"addressname": "-------",`
-                `"internal": false`
-            `}            `
-        `]        `
-    `}`
-`]`
+        `"Address": "6",`    
+        `"ConnectionName": "modbus",`    
+        `"Internal": false,`    
+        `"Tags": [`    
+            `{`    
+                `"name": "-------",`    
+                `"id": "d44fe510-105f-46e4-97bd-deaf17e7406f",`    
+                `"NodeName": "value",`    
+                `"address": "6.9",`    
+                `"type": 4,`    
+                `"direction": 0,`    
+                `"value": "1",`    
+                `"error": true,`    
+                `"force": false,`    
+                `"value": "1",`    
+                `"unit": "",`    
+                `"addressname": "-------",`    
+                `"internal": false`    
+            `},`    
+            `{`    
+                `"name": "-------",`    
+                `"id": "9db24347-36ad-4ead-a59c-3ac658429590",`    
+                `"NodeName": "value",`    
+                `"address": "6.7",`    
+                `"type": 4,`    
+                `"direction": 0,`    
+                `"value": "1",`    
+                `"error": true,`    
+                `"force": false,`    
+                `"value": "1",`    
+                `"unit": "",`    
+                `"addressname": "-------",`    
+                `"internal": false`    
+            `}`    
+        `]`    
+    `}`    
+`]`    
 
 # Folders
 

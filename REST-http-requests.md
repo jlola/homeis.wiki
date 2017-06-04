@@ -139,7 +139,7 @@ GET http://192.168.88.209:81/api/folder/9033b8ed-4cb0-4d55-82dc-b5332aaafb71
     }
 ]
 
-## Read device info
+## Read device data
 
 **Request:**
 

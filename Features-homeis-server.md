@@ -1,6 +1,6 @@
 ## Done
+* https support - version: 2.0.20170604
 ## Doing
-* https support
 ## Todo
 * add logic for user/password validation for changes
 * negation of binary tag api&logic

@@ -9,4 +9,5 @@ Features
 * visible online state on all tag items
 * reqest for login to save changes
 * client vesioning
+* logs browse & view
 ## Inventions

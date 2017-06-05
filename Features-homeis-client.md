@@ -8,4 +8,5 @@ Features
 * run client without server
 * visible online state on all tag items
 * reqest for login to save changes
+* client vesioning
 ## Inventions

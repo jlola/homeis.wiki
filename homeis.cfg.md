@@ -1,14 +1,10 @@
 `Port=82; #Server port`
 
-`UseHttps=true;`
+`UseHttps=true; #true - enabled https, false - enabled http`
 
-`#true - enabled https, false - enabled http`
+`https_key="server.key" #relative path to homeis dir`
 
-`#relative path to homeis dir`
-
-`https_key="server.key"`
-
-`https_cert="server.crt"`
+`https_cert="server.crt" #relative path to homeis dir`
 
 `    SerialPorts = (         {`
                 `Port="/dev/ttyUSB0"             #name of port`

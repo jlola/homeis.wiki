@@ -3,6 +3,8 @@
 ## Doing
 * created/modified date to all items
 ## Todo
+* date time tag
+* add scheduling to starting expresion
 * add logic for user/password validation for changes
 * negation of binary tag api&logic
 ## Inventions

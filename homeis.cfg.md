@@ -6,14 +6,14 @@
 
 `https_cert="server.crt" #relative path to homeis dir`
 
-`    SerialPorts = (         {`
-                `Port="/dev/ttyUSB0"             #name of port`
-                `Driver="Modbus"                 #driver: Modbus over tty`
-                `Name="modbus"`
-                `},`
-                `{`
-                `Port="SimulatedPort"            #name of port`
-                `Driver="ModbusSimulator"        #driver: Simulator of module`
-                `Name="Simulator"`
-                `}`
-`);`
+`    SerialPorts = (         {`    
+                `Port="/dev/ttyUSB0"             #name of port`    
+                `Driver="Modbus"                 #driver: Modbus over tty`    
+                `Name="modbus"`    
+                `},`    
+                `{`    
+                `Port="SimulatedPort"            #name of port`    
+                `Driver="ModbusSimulator"        #driver: Simulator of module`    
+                `Name="Simulator"`    
+                `}`    
+`);`    

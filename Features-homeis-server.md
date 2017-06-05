@@ -3,9 +3,10 @@
 ## Doing
 * created/modified date to all items
 ## Todo
+* user/password management
+* add logic for user/password validation for changes
 * date time tag
 * add scheduling to starting expresion
-* add logic for user/password validation for changes
 * negation of binary tag api&logic
 ## Inventions
 * rights management - read, write, administrator

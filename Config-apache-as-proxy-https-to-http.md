@@ -1,11 +1,11 @@
 1. Install apache    
-`apt-get install apache2`
+`apt-get install apache2`    
 2. enable the Apache SSL module.    
-`a2enmod ssl`
-3.activate the default website
-`a2ensite default-ssl`
-4. install proxy module
-`a2enmod proxy_http`
+`a2enmod ssl`    
+3.activate the default website    
+`a2ensite default-ssl`    
+4. install proxy module    
+`a2enmod proxy_http`    
 5. configure https default site /etc/apache2/sites-enabled/default-ssl.conf    
 `<IfModule mod_ssl.c>`    
         `<VirtualHost _default_:82>`    

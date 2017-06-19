@@ -6,7 +6,7 @@
 `a2ensite default-ssl`
 4. install proxy module
 `a2enmod proxy_http`
-5. configure https default site /etc/apache2/sites-enabled/default-ssl.conf
+5. configure https default site /etc/apache2/sites-enabled/default-ssl.conf    
 `<IfModule mod_ssl.c>`    
         `<VirtualHost _default_:82>`    
                 `ServerAdmin webmaster@localhost`    

@@ -1,4 +1,4 @@
-Apache listne on port https://localhost:82 and redirect to http://localhost:81
+Apache listen on: https://localhost:82 and redirect to http://localhost:81
 
 1. Install apache    
 `apt-get install apache2`    

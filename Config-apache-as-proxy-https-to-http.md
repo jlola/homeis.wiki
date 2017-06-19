@@ -1,6 +1,6 @@
 1. Install apache    
 `apt-get install apache2`    
-2. enable the Apache SSL module.    
+2. enable the Apache SSL module    
 `a2enmod ssl`    
 3.activate the default website    
 `a2ensite default-ssl`    

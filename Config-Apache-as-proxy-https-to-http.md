@@ -1,3 +1,5 @@
+Apache listne on port https://localhost:82 and redirect to http://localhost:81
+
 1. Install apache    
 `apt-get install apache2`    
 2. enable the Apache SSL module    
@@ -18,5 +20,15 @@
     `</Proxy>`    
     `ProxyPass / http://localhost:81/`    
     `ProxyPassReverse / http://localhost:81/`    
+
+6. edit ports on nano /etc/apache2/ports.conf
+    
+`<IfModule ssl_module>`    
+        `Listen 82`    
+`</IfModule>`    
+    
+`<IfModule mod_gnutls.c>`    
+        `Listen 82`    
+`</IfModule>`    
 
 

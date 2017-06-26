@@ -5,6 +5,7 @@ Features
 * Edit data sets
 * Add tags to folder
 ## Todo
+* test to move Angular application to another place
 * client vesioning
 * add about section - shown version of client and version of server
 * run client without server

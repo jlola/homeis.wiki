@@ -6,6 +6,7 @@
 * created/modified date to all items
 ## Todo
 * API for get version of server
+* tag for sending emails
 * user/password management
 * add logic for user/password validation for changes
 * date time tag

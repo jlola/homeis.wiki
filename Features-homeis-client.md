@@ -6,8 +6,7 @@ Features
 * Add tags to folder
 ## Todo
 * test to move Angular application to another place
-* add device enabled to device detail and add color for disabled device
-* add logging page
+* add device enabled checkbox to device detail and add color for disabled device
 * client vesioning
 * add about section - shown version of client and version of server
 * run client without server

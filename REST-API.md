@@ -335,7 +335,7 @@ Response: 200OK
 BadResponse: 403 
 ```json
 {
-  Message: “Popis chyby + cislo radku”
+  "Message": "Popis chyby + cislo radku"
 }
 ```
 

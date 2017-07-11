@@ -6,6 +6,7 @@ GET https://192.168.88.209:82/api/logs
 
 **Response:**
 
+```json
 `[`
     `"info20170531.txt",`
     `"info20170601.txt",`

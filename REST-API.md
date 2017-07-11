@@ -177,7 +177,14 @@ GET http://192.168.88.209:81/api/folder/allitems
 
 POST http://192.168.88.209:81/api/folder
 
-Params: {"type": null, "name": "subtest2", "parentId": "9033b8ed-4cb0-4d55-82dc-b5332aaafb71"}
+Params: 
+```json
+{
+  "type": null, 
+  "name": "subtest2", 
+  "parentId": "9033b8ed-4cb0-4d55-82dc-b5332aaafb71"
+}
+```
 
 **Response:**
 
@@ -247,7 +254,8 @@ params:
 ```json
 {
   "Name":"internidevice",
-  "Tags":[],"Internal":false
+  "Tags":[],
+  "Internal":false
 }
 ```
 
@@ -298,7 +306,18 @@ http://192.168.88.209:81/api/expression/{expressionid}/`
 
 PUT /api/expression/09cb0549-6df2-4998-8899-dfdafff303de
 
-{"parentId":"2144bf01-e768-4d0c-a57f-e615174f54a6","id":"09cb0549-6df2-4998-8899-dfdafff303de","expression":"\nif PA5==true then\n\tPA5 = false\n  \tPA3 = true\n else \n  PA5 = true\n  PA3 = false\n  end\nsleep(1)","running":"1","description":"","name":"negace","errormessage":"","NodeName":"expression"}
+```json
+{
+  "parentId":"2144bf01-e768-4d0c-a57f-e615174f54a6",
+  "id":"09cb0549-6df2-4998-8899-dfdafff303de",
+  "expression":"\nif PA5==true then\n\tPA5 = false\n  \tPA3 = true\n else \n  PA5 = true\n  PA3 = false\n  end\nsleep(1)",
+  "running":"1",
+  "description":"",
+  "name":"negace",
+  "errormessage":"",
+  "NodeName":"expression"
+}
+```
 
 POST http://192.168.88.209:81/api/expression/09cb0549-6df2-4998-8899-dfdafff303de/
 
@@ -314,9 +333,11 @@ GET api/expression/run/{id}
 Response: 200OK
 
 BadResponse: 403 
+```json
 {
-	Message: “Popis chyby + cislo radku”
+  Message: “Popis chyby + cislo radku”
 }
+```
 
 All expression in directory
 

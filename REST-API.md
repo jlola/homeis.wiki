@@ -209,6 +209,7 @@ GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
 
 **Response:**
 
+```json
 [
     {
         "Name": "internitag",
@@ -233,6 +234,7 @@ GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
         ]
     }
 ]
+```
 
 ## Create internal device
 
@@ -242,14 +244,21 @@ POST http://192.168.88.209:81/api/onewiredevices/
 
 params:
 
-{"Name":"internidevice","Tags":[],"Internal":false}
+```json
+{
+  "Name":"internidevice",
+  "Tags":[],"Internal":false
+}
+```
 
 **Response:**
+```json
 [
     {
         "id": "b974e7b0-9ede-4f36-8b1a-ef335057fb50"
     }
 ]
+```
 
 ## Create internal tag
 
@@ -260,7 +269,21 @@ POST http://192.168.88.209:81/api/onewiredevices/devvalue/
 Params:
 
 ```json
-{"parentid":"b974e7b0-9ede-4f36-8b1a-ef335057fb50","name":"tag1","type":0,"logged":true,"internal":true,"unit":" °C","force":false,"direction":0,"IsEnabled":true,"oldvalue":null,"setOutputState":0,"error":true,"__ko_mapping__":{"ignore":[],"include":["_destroy"],"copy":[],"observe":[],"mappedProperties":{},"copiedProperties":{}}}
+{
+  "parentid":"b974e7b0-9ede-4f36-8b1a-ef335057fb50",
+  "name":"tag1",
+  "type":0,
+  "logged":true,
+  "internal":true,
+  "unit":"°C",
+  "force":false,
+  "direction":0,
+  "IsEnabled":true,
+  "oldvalue":null,
+  "setOutputState":0,
+  "error":true,
+  "__ko_mapping__":{"ignore":[],"include":["_destroy"],"copy":[],"observe":[],"mappedProperties":{},"copiedProperties"{}}
+}
 ```
 
 **Response:**

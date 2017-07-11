@@ -25,7 +25,7 @@ GET https://192.168.88.209:82/api/logs/info20170603.txt
 {
     "info20170603.txt":"log text"
 }
-```json
+```
 
 # Modbus
 
@@ -70,7 +70,7 @@ GET http://192.168.88.209:81/api/modbus/registers/modbus/2/0/10
     0,
     0
 ]
-```json
+```
 
 Error: Bad request 400
 
@@ -144,6 +144,7 @@ GET https://192.168.88.209:82/api/onewiredevices
         ]    
     }
 ]
+```
 
 # Folders
 
@@ -155,6 +156,7 @@ GET http://192.168.88.209:81/api/folder/allitems
 
 **Response:**
 
+```json
 [
     {
         "name": "test",
@@ -167,6 +169,7 @@ GET http://192.168.88.209:81/api/folder/allitems
         "id": "82a4336b-833f-4f56-b225-f5c4c7563dee"
     }
 ]
+```
 
 ## Create folder
 
@@ -188,6 +191,7 @@ GET http://192.168.88.209:81/api/folder/9033b8ed-4cb0-4d55-82dc-b5332aaafb71
 
 **Response:**
 
+```json
 [
     {
         "name": "test",
@@ -195,6 +199,7 @@ GET http://192.168.88.209:81/api/folder/9033b8ed-4cb0-4d55-82dc-b5332aaafb71
         "id": "9033b8ed-4cb0-4d55-82dc-b5332aaafb71"
     }
 ]
+```
 
 ## Read device data
 

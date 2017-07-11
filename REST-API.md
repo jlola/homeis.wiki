@@ -13,6 +13,7 @@ GET https://192.168.88.209:82/api/logs
     "info20170602.txt",
     "info20170603.txt"
 ]
+```json
 
 ## Get log file
 
@@ -20,9 +21,11 @@ GET https://192.168.88.209:82/api/logs
 GET https://192.168.88.209:82/api/logs/info20170603.txt
 
 **Response:**
+```json
 {
     "info20170603.txt":"log text"
 }
+```json
 
 # Modbus
 
@@ -32,6 +35,7 @@ GET https://192.168.88.209:82/api/logs/info20170603.txt
 GET http://192.168.88.209:81/api/connectors
 
 **Response:**
+```
 [
     {
         "Name": "modbus",
@@ -39,7 +43,7 @@ GET http://192.168.88.209:81/api/connectors
         "Port": "/dev/ttyUSB0"
     }
 ]
-
+```
 
 ## Read registers
 
@@ -53,6 +57,7 @@ Reads from device {devaddress} base address:{base}, registers count: {count}
 GET http://192.168.88.209:81/api/modbus/registers/modbus/2/0/10
 
 **Response:**
+```json
 [
     6,
     3,
@@ -65,6 +70,7 @@ GET http://192.168.88.209:81/api/modbus/registers/modbus/2/0/10
     0,
     0
 ]
+```json
 
 Error: Bad request 400
 
@@ -95,48 +101,49 @@ GET http://192.168.88.209:81/api/modbus/scan/modbus/3
 GET https://192.168.88.209:82/api/onewiredevices
 
 **Response:**
-`[`    
-    `{`    
-        `"Name": "m6 disabled",`    
-        `"Id": "61ce5d2f-bee3-4781-b6b4-b5e3e2675fe5",`    
-        `"Enabled": false,`    
-        `"Address": "6",`    
-        `"ConnectionName": "modbus",`    
-        `"Internal": false,`    
-        `"Tags": [`    
-            `{`    
-                `"name": "-------",`    
-                `"id": "d44fe510-105f-46e4-97bd-deaf17e7406f",`    
-                `"NodeName": "value",`    
-                `"address": "6.9",`    
-                `"type": 4,`    
-                `"direction": 0,`    
-                `"value": "1",`    
-                `"error": true,`    
-                `"force": false,`    
-                `"value": "1",`    
-                `"unit": "",`    
-                `"addressname": "-------",`    
-                `"internal": false`    
-            `},`    
-            `{`    
-                `"name": "-------",`    
-                `"id": "9db24347-36ad-4ead-a59c-3ac658429590",`    
-                `"NodeName": "value",`    
-                `"address": "6.7",`    
-                `"type": 4,`    
-                `"direction": 0,`    
-                `"value": "1",`    
-                `"error": true,`    
-                `"force": false,`    
-                `"value": "1",`    
-                `"unit": "",`    
-                `"addressname": "-------",`    
-                `"internal": false`    
-            `}`    
-        `]`    
-    `}`    
-`]`    
+```json
+[    
+    {    
+        "Name": "m6 disabled",
+        "Id": "61ce5d2f-bee3-4781-b6b4-b5e3e2675fe5",
+        "Enabled": false,
+        "Address": "6",
+        "ConnectionName": "modbus",
+        "Internal": false,
+        "Tags": [
+            {
+                "name": "-------",
+                "id": "d44fe510-105f-46e4-97bd-deaf17e7406f",
+                "NodeName": "value",
+                "address": "6.9",
+                "type": 4,
+                "direction": 0,
+                "value": "1",
+                "error": true,
+                "force": false,
+                "value": "1",
+                "unit": "",
+                "addressname": "-------",
+                "internal": false
+            },    
+            {
+                "name": "-------",
+                "id": "9db24347-36ad-4ead-a59c-3ac658429590",
+                "NodeName": "value",
+                "address": "6.7",
+                "type": 4,
+                "direction": 0,
+                "value": "1",
+                "error": true,
+                "force": false,
+                "value": "1",
+                "unit": "",
+                "addressname": "-------",
+                "internal": false
+            }   
+        ]    
+    }
+]
 
 # Folders
 

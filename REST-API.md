@@ -13,7 +13,7 @@ GET https://192.168.88.209:82/api/logs
     "info20170602.txt",
     "info20170603.txt"
 ]
-```json
+```
 
 ## Get log file
 

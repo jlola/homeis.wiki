@@ -2,7 +2,7 @@
 * logs api - version: 2.0.20170604
 * https support - version: 2.0.20170604
 * configured apache as proxy https to http.
-* created/modified date to all items
+* created/modified date to all items - not released
 ## Doing
 
 ## Todo

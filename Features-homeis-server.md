@@ -2,8 +2,9 @@
 * logs api - version: 2.0.20170604
 * https support - version: 2.0.20170604
 * configured apache as proxy https to http.
-## Doing
 * created/modified date to all items
+## Doing
+
 ## Todo
 * API for get version of server
 * tag for sending emails

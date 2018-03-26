@@ -9,6 +9,7 @@ Features
 * client vesioning
 ## Doing
 ## Todo
+* after delete folder should return to upper folder
 * reqest message for login to save changes
 * implement remove device/tag button
 * state of connection to homeis

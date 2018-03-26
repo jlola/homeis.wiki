@@ -9,7 +9,9 @@ Features
 * client vesioning
 ## Doing
 ## Todo
+* reqest message for login to save changes
+* implement remove device/tag button
+* state of connection to homeis
 * add device enabled checkbox to device detail and add color for disabled device
 * add about section - shown version of client and version of server
-* reqest message for login to save changes
 ## Inventions

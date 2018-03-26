@@ -4,10 +4,9 @@
 * configured apache as proxy https to http.
 * created/modified date to all items - not released
 ## Doing
-
+* tag for sending emails
 ## Todo
 * API for get version of server
-* tag for sending emails
 * user/password management
 * add logic for user/password validation for changes
 * date time tag

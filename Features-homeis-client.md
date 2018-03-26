@@ -11,5 +11,5 @@ Features
 ## Todo
 * add device enabled checkbox to device detail and add color for disabled device
 * add about section - shown version of client and version of server
-* reqest for login to save changes
+* reqest message for login to save changes
 ## Inventions

@@ -9,6 +9,7 @@ Features
 * client vesioning
 ## Doing
 ## Todo
+* add device icon to main row in list of devices with tags
 * after successfully delete folder should return to upper folder
 * reqest message for login to save changes
 * implement remove device/tag button

@@ -12,7 +12,7 @@ Features
 * add device icon to main row in list of devices with tags
 * after successfully delete folder should return to upper folder
 * reqest message for login to save changes
-* implement remove device/tag button
+* implement delete device/tag button in list of devices
 * state of connection to homeis
 * add device enabled checkbox to device detail and add color for disabled device
 * add about section - shown version of client and version of server

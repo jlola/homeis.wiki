@@ -38,9 +38,9 @@ GET http://192.168.88.209:81/api/connectors
 ```
 [
     {
-        "Name": "modbus",
-        "Driver": "MODBUS",
-        "Port": "/dev/ttyUSB0"
+        "name": "modbus",
+        "driver": "MODBUS",
+        "port": "/dev/ttyUSB0"
     }
 ]
 ```
@@ -104,17 +104,17 @@ GET https://192.168.88.209:82/api/onewiredevices
 ```json
 [    
     {    
-        "Name": "m6 disabled",
-        "Id": "61ce5d2f-bee3-4781-b6b4-b5e3e2675fe5",
-        "Enabled": false,
-        "Address": "6",
-        "ConnectionName": "modbus",
-        "Internal": false,
-        "Tags": [
+        "name": "m6 disabled",
+        "id": "61ce5d2f-bee3-4781-b6b4-b5e3e2675fe5",
+        "enabled": false,
+        "address": "6",
+        "connectionName": "modbus",
+        "internal": false,
+        "tags": [
             {
                 "name": "-------",
                 "id": "d44fe510-105f-46e4-97bd-deaf17e7406f",
-                "NodeName": "value",
+                "nodeName": "value",
                 "address": "6.9",
                 "type": 4,
                 "direction": 0,
@@ -123,13 +123,13 @@ GET https://192.168.88.209:82/api/onewiredevices
                 "force": false,
                 "value": "1",
                 "unit": "",
-                "addressname": "-------",
+                "addressName": "-------",
                 "internal": false
             },    
             {
                 "name": "-------",
                 "id": "9db24347-36ad-4ead-a59c-3ac658429590",
-                "NodeName": "value",
+                "nodeName": "value",
                 "address": "6.7",
                 "type": 4,
                 "direction": 0,
@@ -160,12 +160,12 @@ GET http://192.168.88.209:81/api/folder/allitems
 [
     {
         "name": "test",
-        "NodeName": "folder",
+        "nodeName": "folder",
         "id": "9033b8ed-4cb0-4d55-82dc-b5332aaafb71"
     },
     {
         "name": "test2",
-        "NodeName": "folder",
+        "nodeName": "folder",
         "id": "82a4336b-833f-4f56-b225-f5c4c7563dee"
     }
 ]
@@ -202,7 +202,7 @@ GET http://192.168.88.209:81/api/folder/9033b8ed-4cb0-4d55-82dc-b5332aaafb71
 [
     {
         "name": "test",
-        "NodeName": "folder",
+        "nodeName": "folder",
         "id": "9033b8ed-4cb0-4d55-82dc-b5332aaafb71"
     }
 ]
@@ -219,14 +219,14 @@ GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
 ```json
 [
     {
-        "Name": "internitag",
-        "Id": "b974e7b0-9ede-4f36-8b1a-ef335057fb50",
-        "Internal": true,
-        "Tags": [
+        "name": "internitag",
+        "id": "b974e7b0-9ede-4f36-8b1a-ef335057fb50",
+        "internal": true,
+        "tags": [
             {
                 "name": "tag1",
                 "id": "887a4c58-da60-45a4-95e0-534da16f6b5c",
-                "NodeName": "value",
+                "nodeName": "value",
                 "address": "b974e7b0-9ede-4f36-8b1a-ef335057fb50.0",
                 "type": 0,
                 "direction": 2,
@@ -253,9 +253,9 @@ params:
 
 ```json
 {
-  "Name":"internidevice",
-  "Tags":[],
-  "Internal":false
+  "name":"internal device",
+  "tags":[],
+  "internal":false
 }
 ```
 
@@ -286,11 +286,38 @@ Params:
   "unit":"°C",
   "force":false,
   "direction":0,
-  "IsEnabled":true,
+  "enabled":true,
+  "oldValue":null,
+  "setOutputState":0,
+  "error":true  
+}
+```
+
+**Response:**
+
+OK
+
+## Create email tag
+
+**Request:**
+
+POST http://192.168.88.209:81/api/onewiredevices/devvalue/
+
+Params:
+
+```json
+{
+  "parentid":"b974e7b0-9ede-4f36-8b1a-ef335057fb50",
+  "name":"email tag",
+  "type":0,
+  "logged":true,
+  "internal":true,
+  "force":false,
+  "direction":0,
+  "enabled":true,
   "oldvalue":null,
   "setOutputState":0,
-  "error":true,
-  "__ko_mapping__":{"ignore":[],"include":["_destroy"],"copy":[],"observe":[],"mappedProperties":{},"copiedProperties"{}}
+  "error":true  
 }
 ```
 

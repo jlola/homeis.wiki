@@ -16,4 +16,13 @@
                 `Driver="ModbusSimulator"        #driver: Simulator of module`    
                 `Name="Simulator"`    
                 `}`    
-`);`    
+`);`
+
+#log level
+'LogLevel="Info";'
+
+#config smtp server
+'SmtpServer="smtp server";' 
+'SmtpUserName="login"'
+'SmtpPassword="password"'
+`

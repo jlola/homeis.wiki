@@ -19,9 +19,11 @@
 `);`
 
 #log level
+
 `LogLevel="Info";`
 
 #config smtp server
+
 `SmtpServer="smtp server";`
 `SmtpUserName="login"`
 `SmtpPassword="password"`

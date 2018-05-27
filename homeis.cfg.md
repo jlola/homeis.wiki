@@ -18,9 +18,8 @@
                 `}`    
 `);`
 
-#log level
-
-`LogLevel="Info";`    
+#log level    
+`LogLevel="Info";` #possible values: Error,Info,Trace    
 
 #config smtp server
 

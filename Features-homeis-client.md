@@ -9,6 +9,7 @@ Features
 * client vesioning
 ## Doing
 ## Todo
+* New virtual device button on devices list
 * add device icon to main row in list of devices with tags
 * after successfully delete folder should return to upper folder
 * reqest message for login to save changes

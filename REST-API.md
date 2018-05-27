@@ -315,11 +315,10 @@ Params:
   "force":false,
   "direction":0,
   "enabled":true,
-  "oldvalue":null,
   "sender": "name@email.cz",
   "receivers":"name1@email.cz;name2@email.cz",
   "setOutputState":0,
-  "error":true  
+  "error":false  
 }
 ```
 

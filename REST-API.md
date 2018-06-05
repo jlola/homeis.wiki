@@ -310,7 +310,6 @@ Params:
   "parentid":"b974e7b0-9ede-4f36-8b1a-ef335057fb50",
   "name":"email tag",
   "type":5,
-  "logged":true,
   "internal":true,
   "sender": "name@email.cz",
   "receivers":"name1@email.cz;name2@email.cz"

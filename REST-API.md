@@ -312,13 +312,8 @@ Params:
   "type":5,
   "logged":true,
   "internal":true,
-  "force":false,
-  "direction":0,
-  "enabled":true,
   "sender": "name@email.cz",
-  "receivers":"name1@email.cz;name2@email.cz",
-  "setOutputState":0,
-  "error":false  
+  "receivers":"name1@email.cz;name2@email.cz"
 }
 ```
 

@@ -278,18 +278,9 @@ Params:
 
 ```json
 {
-  "parentid":"b974e7b0-9ede-4f36-8b1a-ef335057fb50",
+  "parentId":"b974e7b0-9ede-4f36-8b1a-ef335057fb50",
   "name":"tag1",
-  "type":0,
-  "logged":true,
-  "internal":true,
-  "unit":"°C",
-  "force":false,
-  "direction":0,
-  "enabled":true,
-  "oldValue":null,
-  "setOutputState":0,
-  "error":true  
+  "type":0
 }
 ```
 
@@ -307,7 +298,7 @@ Params:
 
 ```json
 {
-  "parentid":"b974e7b0-9ede-4f36-8b1a-ef335057fb50",
+  "parentId":"b974e7b0-9ede-4f36-8b1a-ef335057fb50",
   "name":"email tag",
   "type":5,
   "internal":true,

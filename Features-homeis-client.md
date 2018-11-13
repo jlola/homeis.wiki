@@ -1,4 +1,12 @@
 Features
+## Doing
+## Todo
+* client vesioning
+* add device icon to main row in list of devices with tags
+* after successfully delete folder should return to upper folder
+* implement delete device/tag button in list of devices
+* add color for disabled device and tag
+* add about section - shown version of client and version of server
 ## Done
 * first page are folders - main page must be index.html (not index2.html)
 * Edit data sets
@@ -8,13 +16,6 @@ Features
 * run client without server
 * New virtual device button on devices list
 * reqest message for login to save changes
-## Doing
-## Todo
-* client vesioning
-* add device icon to main row in list of devices with tags
-* after successfully delete folder should return to upper folder
-* implement delete device/tag button in list of devices
 * state of connection to homeis
-* add device enabled checkbox to device detail and add color for disabled device
-* add about section - shown version of client and version of server
+*add device enabled button to device detail
 ## Inventions

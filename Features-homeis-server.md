@@ -1,8 +1,8 @@
 ## Doing
 * user/password management
+* add logic for user/password validation for changes
 ## Todo
 * API for get version of server
-* add logic for user/password validation for changes
 * date time tag
 * add scheduling to starting expresion
 * negation of binary tag api&logic

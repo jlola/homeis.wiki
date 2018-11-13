@@ -1,6 +1,7 @@
 Features
 ## Doing
 ## Todo
+* email tag
 * client vesioning
 * add device icon to main row in list of devices with tags
 * after successfully delete folder should return to upper folder

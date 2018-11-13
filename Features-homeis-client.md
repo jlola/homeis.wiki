@@ -6,10 +6,10 @@ Features
 * logs browse & view
 * visible online state on all tag items
 * run client without server
-* client vesioning
+* New virtual device button on devices list
 ## Doing
 ## Todo
-* New virtual device button on devices list
+* client vesioning
 * add device icon to main row in list of devices with tags
 * after successfully delete folder should return to upper folder
 * reqest message for login to save changes

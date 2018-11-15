@@ -3,8 +3,10 @@
 * add logic for user/password validation for changes
 ## Todo
 * API for get version of server
-* date time tag
-* add scheduling to starting expresion
+* stopwatch to lua
+* swap addresses between two tags
+* history tags
+* add scheduling starting expresion
 * negation of binary tag api&logic
 ## Done
 * logs api - version: 2.0.20170604

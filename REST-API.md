@@ -1,9 +1,8 @@
 # Users
 
 ## Login user
-**Request:**
-POST http://localhost:90/api/users/login
-**Response:**
+**Request:**    
+POST http://localhost:90/api/users/login    
 ```json
 {
     "userName": "admin",
@@ -11,7 +10,12 @@ POST http://localhost:90/api/users/login
     "sessionId": "sessionid"
 }
 ```
-
+**Response:**
+```json
+{
+    "sessionHash": "6a3fd2f6b2621c766a3f05ab026ab5ddbe4c370ef24def39fca1395b59e401f4"
+}
+```
 ## Log out user
 
 ## Read users

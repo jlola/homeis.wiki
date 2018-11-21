@@ -9,7 +9,8 @@
 
 ## Read users
 **Request:**
-http://\<server\>:\<port\>/api/users
+http://\<server\>:\<port\>/api/users    
+
 **Response:**
 ```json
 [

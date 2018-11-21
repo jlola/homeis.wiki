@@ -1,8 +1,31 @@
 # Users
 
+## Login user
+**Request:**
+
+**Response:**
+
+## Log out user
+
 ## Read users
 **Request:**
 
+**Response:**
+
+## Create new user
+**Request:**
+
+**Response:**
+
+## Save user
+**Request:**
+
+**Response:**
+
+## Save user
+**Request:**
+
+## Delete user
 **Response:**
 
 # Logs

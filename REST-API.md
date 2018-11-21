@@ -2,8 +2,15 @@
 
 ## Login user
 **Request:**
-
+POST http://localhost:90/api/users/login
 **Response:**
+```json
+{
+    "userName": "admin",
+    "password": "admin",
+    "sessionId": "sessionid"
+}
+```
 
 ## Log out user
 

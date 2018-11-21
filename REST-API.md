@@ -8,8 +8,8 @@
 ## Log out user
 
 ## Read users
-**Request:**
-http://\<server\>:\<port\>/api/users    
+**Request:**    
+GET http://\<server\>:\<port\>/api/users    
 
 **Response:**
 ```json

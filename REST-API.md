@@ -42,7 +42,7 @@ GET http://\<server\>:\<port\>/api/users
 ## Get user
 **Request**    
 GET http://localhost:90/api/users/{userId}    
-GET http://localhost:90/api/users/4a9f705a-6f5f-4180-af62-f4befa790462
+GET http://localhost:90/api/users/4a9f705a-6f5f-4180-af62-f4befa790462    
 **Response**
 ```json
 {

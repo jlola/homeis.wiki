@@ -9,9 +9,24 @@
 
 ## Read users
 **Request:**
-
+http://<server>:<port>/api/users
 **Response:**
-
+```json
+[
+    {
+        "id": "a7cbbe05-e95c-494a-940f-2d2d0bdc7f8f",
+        "userName": "admin",
+        "firstName": "",
+        "lastName": ""
+    },
+    {
+        "id": "eb097e91-663b-4d49-98e0-29b40b136500",
+        "userName": "userName",
+        "firstName": "firstName",
+        "lastName": "lastName"
+    }
+]
+```
 ## Create new user
 **Request:**
 

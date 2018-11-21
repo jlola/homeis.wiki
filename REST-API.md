@@ -42,7 +42,6 @@ GET http://\<server\>:\<port\>/api/users
 ## Create new user
 **Request:**    
 POST http://localhost:90/api/users    
-**Response:**
 ```json
 {
     "userName": "userName",
@@ -50,7 +49,9 @@ POST http://localhost:90/api/users
     "lastName": "lastName"
 }
 ```
-
+**Response:**
+```json
+```
 ## Save user
 **Request:**
 

@@ -1,3 +1,10 @@
+# Users
+
+## Read users
+**Request:**
+
+**Response:**
+
 # Logs
 
 ## List of log files

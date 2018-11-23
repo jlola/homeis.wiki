@@ -2,6 +2,7 @@
 * user/password management
 * add logic for user/password validation for changes
 ## Todo
+* add list of available tags
 * API for get version of server
 * stopwatch to lua
 * swap addresses between two tags

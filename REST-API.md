@@ -18,13 +18,12 @@ POST http://localhost:90/api/users/login
 ```
 ## Log out user    
 **Request**    
+POST http://localhost:90/api/users/logout    
 ```json
 {
     "sessionHash": "6a3fd2f6b2621c766a3f05ab026ab5ddbe4c370ef24def39fca1395b59e401f4"
 }
-```    
-POST http://localhost:90/api/users/logout    
-    
+```       
 ## Read users
 **Request:**    
 GET http://\<server\>:\<port\>/api/users    

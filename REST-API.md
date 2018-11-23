@@ -17,7 +17,7 @@ POST http://localhost:90/api/users/login
 }
 ```
 ## Log out user    
-**Request**    
+**Request:**    
 POST http://localhost:90/api/users/logout    
 ```json
 {

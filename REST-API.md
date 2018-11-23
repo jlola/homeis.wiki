@@ -70,6 +70,11 @@ POST http://localhost:90/api/users
 ```
 **Response:**
 ```json
+{
+    "id": "a7ed4c0d-5ece-4f5a-b67e-c64618ee5f58",
+    "userName": "userName",
+    "firstName": "firstName",
+    "lastName": "lastName"
 ```
 ## Save user
 **Request:**

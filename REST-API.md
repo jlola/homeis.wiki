@@ -75,6 +75,7 @@ POST http://localhost:90/api/users
     "userName": "userName",
     "firstName": "firstName",
     "lastName": "lastName"
+}
 ```
 ## Save user
 **Request:**

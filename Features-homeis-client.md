@@ -1,8 +1,9 @@
 Features
 ## Doing
-## Todo
+## ToDo
 * email tag
-* client vesioning
+* add list of available tags to expression editor intellisence
+* client version
 * add device icon to main row in list of devices with tags
 * after successfully delete folder should return to upper folder
 * implement delete device/tag button in list of devices

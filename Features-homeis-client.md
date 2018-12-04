@@ -6,7 +6,7 @@ Features
 * client version
 * add device icon to main row in list of devices with tags
 * after successfully delete folder should return to upper folder
-* implement delete device/tag button in list of devices
+* implement delete device/tag button in detail of tag or device
 * add color for disabled device and tag
 * add about section - shown version of client and version of server
 ## Done

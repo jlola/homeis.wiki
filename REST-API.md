@@ -25,6 +25,16 @@ POST http://localhost:90/api/users/logout
     "sessionHash": "6a3fd2f6b2621c766a3f05ab026ab5ddbe4c370ef24def39fca1395b59e401f4"
 }
 ```       
+## Change password
+**Request:**    
+PUT http://localhost:90/api/users/changepassword    
+```
+json{
+    "id": "f14d17b9-c8db-4962-beb5-8cde403294e3",
+    "oldPassword": "",
+    "newPassword": "newpassword"
+}
+```
 ## Read users
 **Request:**    
 GET http://\<server\>:\<port\>/api/users    

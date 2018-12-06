@@ -16,6 +16,7 @@ POST http://localhost:90/api/users/login
     "sessionHash": "6a3fd2f6b2621c766a3f05ab026ab5ddbe4c370ef24def39fca1395b59e401f4"
 }
 ```
+**each request is sent with sessionHash ass password and username as user in basic authentication**
 ## Log out user    
 **Request:**    
 POST http://localhost:90/api/users/logout    

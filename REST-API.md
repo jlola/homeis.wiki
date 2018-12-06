@@ -77,17 +77,35 @@ POST http://localhost:90/api/users
     "lastName": "lastName"
 }
 ```
-## Save user
+## Update user
 **Request:**
-
+PUT http://localhost:90/api/users/{userId}
+PUT http://localhost:90/api/users/01751af9-2515-496b-8931-0acaa02c39b7
+```json
+{
+    "id": "01751af9-2515-496b-8931-0acaa02c39b7",
+    "userName": "admin",
+    "firstName": "adminFirstName",
+    "lastName": "adminLastName"
+}
+```
 **Response:**
-
-## Save user
-**Request:**
+```json
+{
+    "id": "01751af9-2515-496b-8931-0acaa02c39b7",
+    "userName": "admin",
+    "firstName": "adminFirstName",
+    "lastName": "adminLastName"
+}
+```
 
 ## Delete user
+DELETE http://localhost:90/api/users/{userId}    
+DELETE http://localhost:90/api/users/2983f07c-b84f-4faf-9312-d17f4798fb2e    
 **Response:**
-
+{
+    "message": "OK"
+}
 # Logs
 
 ## List of log files

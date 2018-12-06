@@ -78,9 +78,9 @@ POST http://localhost:90/api/users
 }
 ```
 ## Update user
-**Request:**
-PUT http://localhost:90/api/users/{userId}
-PUT http://localhost:90/api/users/01751af9-2515-496b-8931-0acaa02c39b7
+**Request:**    
+PUT http://localhost:90/api/users/{userId}    
+PUT http://localhost:90/api/users/01751af9-2515-496b-8931-0acaa02c39b7    
 ```json
 {
     "id": "01751af9-2515-496b-8931-0acaa02c39b7",

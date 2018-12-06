@@ -70,6 +70,19 @@ GET http://localhost:90/api/users/4a9f705a-6f5f-4180-af62-f4befa790462
     "lastName": "lastName"
 }
 ```
+## Find user by name
+**Request**
+GET http://localhost:90/api/users/findbyname/<userName>    
+GET http://localhost:90/api/users/findbyname/userName    
+**Response**
+```json
+{
+    "id": "01751af9-2515-496b-8931-0acaa02c39b7",
+    "userName": "admin",
+    "firstName": "adminFirstName",
+    "lastName": "adminLastName"
+}
+```
 ## Create new user
 **Request:**    
 POST http://localhost:90/api/users    

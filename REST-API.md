@@ -78,7 +78,7 @@ GET http://localhost:90/api/users/findbyname/userName
 ```json
 {
     "id": "01751af9-2515-496b-8931-0acaa02c39b7",
-    "userName": "admin",
+    "userName": "userName",
     "firstName": "adminFirstName",
     "lastName": "adminLastName"
 }

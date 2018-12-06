@@ -26,10 +26,11 @@ POST http://localhost:90/api/users/logout
 }
 ```       
 ## Change password
+
 **Request:**    
 PUT http://localhost:90/api/users/changepassword    
-```
-json{
+```json
+{
     "id": "f14d17b9-c8db-4962-beb5-8cde403294e3",
     "oldPassword": "",
     "newPassword": "newpassword"

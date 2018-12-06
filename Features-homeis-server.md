@@ -1,6 +1,4 @@
 ## Doing
-* user/password management
-* add logic for user/password validation for changes
 ## Todo
 * add list of available tags
 * API for get version of server
@@ -10,6 +8,8 @@
 * add scheduling starting expresion
 * negation of binary tag api&logic
 ## Done
+* user/password management
+* add logic for user/password validation for changes
 * logs api - version: 2.0.20170604
 * https support - version: 2.0.20170604
 * configured apache as proxy https to http.

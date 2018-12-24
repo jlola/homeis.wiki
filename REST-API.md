@@ -30,7 +30,7 @@
 ## Change password
 
 **Request:**    
-```PUT http://localhost:90/api/users/changepassword```    
+```PUT http://<server>:<port>/api/users/changepassword```    
 ```json
 {
     "id": "f14d17b9-c8db-4962-beb5-8cde403294e3",
@@ -61,8 +61,9 @@
 ```
 ## Get user
 **Request**    
-```GET http://<server>:<port>/api/users/<userId>```
-GET http://<server>:<port>/api/users/4a9f705a-6f5f-4180-af62-f4befa790462    
+```GET http://<server>:<port>/api/users/<userId>```    
+```GET http://<server>:<port>/api/users/4a9f705a-6f5f-4180-af62-f4befa790462```    
+
 **Response**
 ```json
 {
@@ -153,7 +154,7 @@ GET http://<server>:<port>/api/users/4a9f705a-6f5f-4180-af62-f4befa790462
 ## Get log file
 
 **Request:**
-```GET https://192.168.88.209:82/api/logs/info20170603.txt```
+```GET https://<server>:<port>/api/logs/info20170603.txt```
 
 **Response:**
 ```json
@@ -167,7 +168,7 @@ GET http://<server>:<port>/api/users/4a9f705a-6f5f-4180-af62-f4befa790462
 ## Read list of connectors
 
 **Request:**
-```GET http://192.168.88.209:81/api/connectors```
+```GET http://<server>:<port>/api/connectors```
 
 **Response:**
 ```JSON
@@ -187,9 +188,9 @@ Reads from device {devaddress} base address:{base}, registers count: {count}
 
 **Request**
 
-```GET http://192.168.88.209:81/api/modbus/registers/<driver_name>/<device_address>/<start_position>/<count registers>```
+```GET http://<server>:<port>/api/modbus/registers/<driver_name>/<device_address>/<start_position>/<count registers>```
 
-```GET http://192.168.88.209:81/api/modbus/registers/modbus/2/0/10```
+```GET http://<server>:<port>/api/modbus/registers/modbus/2/0/10```
 
 **Response:**
 ```json
@@ -213,9 +214,8 @@ Error: Bad request 400
 
 **Request**
 
-```PUT http://192.168.88.209:81/api/modbus/registers/<driver_name>/<device_address>/<register_position>/<value>```    
-
-```PUT http://192.168.88.209:81/api/modbus/registers/modbus/3/3/1```    
+```PUT http://<server>:<port>/api/modbus/registers/<driver_name>/<device_address>/<register_position>/<value>```    
+```PUT http://<server>:<port>/api/modbus/registers/modbus/3/3/1```    
 
 Description: Write to device {devaddress} base address:{base}, new register value: {value}
 

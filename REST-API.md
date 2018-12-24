@@ -131,9 +131,11 @@
 ```DELETE http://<server>:<port>/api/users/{userId}```    
 ```DELETE http://<server>:<port>/api/users/2983f07c-b84f-4faf-9312-d17f4798fb2e```    
 **Response:**    
+```json
 {
     "message": "OK"
 }
+```
 # Logs
 
 ## List of log files

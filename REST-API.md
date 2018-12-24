@@ -448,7 +448,7 @@ OK
 
 ## Get expression
 
-```GET http://\<server\>:\<port\>/api/expression/\<expressionId\>    
+```GET http://<server>:<port>/api/expression/<expressionId>    
 GET http://\<server\>:\<port\>/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9    
 ```
 Response:    

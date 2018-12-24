@@ -40,7 +40,7 @@
 ```
 ## Read users
 **Request:**    
-```GET http://\<server\>:\<port\>/api/users```    
+```GET http://<server>:<port>/api/users```    
 
 **Response:**
 ```json

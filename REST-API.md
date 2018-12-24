@@ -514,12 +514,12 @@ Response:
 200 OK
 
 ## Add tag to expression    
-PUT http://localhost:90/api/expression/<expressionId>/addtag/<tagId>
+PUT http://localhost:90/api/expression/\<expressionId\>/addtag/\<tagId\>    
 
-PUT http://localhost:90/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/addtag/bef36261-e600-4f96-b985-4f7b4fb79e5d
+PUT http://localhost:90/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/addtag/bef36261-e600-4f96-b985-4f7b4fb79e5d    
 
 ## Remove tag from expression    
-DELETE http://localhost:90/api/expression/<expressionId>/removetag/<tagId>    
+DELETE http://localhost:90/api/expression/\<expressionId\>/removetag/\<tagId\>    
 
 DELETE http://localhost:90/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/removetag/bef36261-e600-4f96-b985-4f7b4fb79e5d    
 

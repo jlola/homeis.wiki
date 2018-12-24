@@ -2,7 +2,7 @@
 
 ## Login user
 **Request:**    
-```POST http://localhost:90/api/users/login```    
+```POST http://<server>:<port>/api/users/login```    
 ```json
 {
     "userName": "admin",

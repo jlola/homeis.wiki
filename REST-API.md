@@ -446,6 +446,49 @@ OK
 
 # Expressions
 
+## Get expression
+
+GET http://localhost:90/api/expression/<expressionId>
+GET http://localhost:90/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9
+Response:    
+```json
+{
+    "name": "newExpression",
+    "createTime": "2018-12-24T11:37:20.00Z",
+    "modifyTime": "2018-12-24T11:37:20.00Z",
+    "nodeName": "expression",
+    "expression": "if(1== 1) then test=1 end",
+    "errorMessage": "",
+    "description": "",
+    "id": "5ec689fc-70b5-4fdd-b940-eac9256517e9",
+    "running": false,
+    "parentId": "0e1d04bd-66ad-4025-a362-1731c22ca7c9",
+    "tags": [
+        {
+            "name": "tagtest",
+            "createTime": "2018-12-24T11:37:20.00Z",
+            "modifyTime": "2018-12-24T11:37:20.00Z",
+            "dirValueId": "846ed4f1-b567-4ad7-bc50-269231dbe2f5",
+            "parentId": "5ec689fc-70b5-4fdd-b940-eac9256517e9",
+            "id": "bef36261-e600-4f96-b985-4f7b4fb79e5d",
+            "nodeName": "value",
+            "address": "f8d86a27-0806-40e7-806f-93257042d449.0",
+            "type": 0,
+            "direction": 2,
+            "value": "0",
+            "valueChangeTime": "1970-01-01T01:00:00.00Z",
+            "error": false,
+            "force": false,
+            "unit": "",
+            "addressName": "",
+            "virtual": true
+        }
+    ]
+}
+
+```
+
+
 ## Create expression
 
 http://192.168.88.209:81/api/expression/{expressionid}/`

@@ -62,7 +62,7 @@
 ## Get user
 **Request**    
 ```GET http://<server>:<port>/api/users/<userId>```
-GET http://localhost:90/api/users/4a9f705a-6f5f-4180-af62-f4befa790462    
+GET http://<server>:<port>/api/users/4a9f705a-6f5f-4180-af62-f4befa790462    
 **Response**
 ```json
 {
@@ -74,8 +74,8 @@ GET http://localhost:90/api/users/4a9f705a-6f5f-4180-af62-f4befa790462
 ```
 ## Find user by name
 **Request**    
-```GET http://localhost:90/api/users/findbyname/<userName>```
-```GET http://localhost:90/api/users/findbyname/userName```
+```GET http://<server>:<port>/api/users/findbyname/<userName>```
+```GET http://<server>:<port>/api/users/findbyname/userName```
 **Response**
 ```json
 {
@@ -87,7 +87,7 @@ GET http://localhost:90/api/users/4a9f705a-6f5f-4180-af62-f4befa790462
 ```
 ## Create new user
 **Request:**    
-```POST http://localhost:90/api/users```    
+```POST http://<server>:<port>/api/users```    
 ```json
 {
     "userName": "userName",
@@ -106,8 +106,8 @@ GET http://localhost:90/api/users/4a9f705a-6f5f-4180-af62-f4befa790462
 ```
 ## Update user
 **Request:**    
-```PUT http://localhost:90/api/users/<userId>```    
-```PUT http://localhost:90/api/users/01751af9-2515-496b-8931-0acaa02c39b7```    
+```PUT http://<server>:<port>/api/users/<userId>```    
+```PUT http://<server>:<port>/api/users/01751af9-2515-496b-8931-0acaa02c39b7```    
 ```json
 {
     "id": "01751af9-2515-496b-8931-0acaa02c39b7",
@@ -127,8 +127,8 @@ GET http://localhost:90/api/users/4a9f705a-6f5f-4180-af62-f4befa790462
 ```
 
 ## Delete user
-```DELETE http://localhost:90/api/users/{userId}```
-```DELETE http://localhost:90/api/users/2983f07c-b84f-4faf-9312-d17f4798fb2e```
+```DELETE http://<server>:<port>/api/users/{userId}```
+```DELETE http://<server>:<port>/api/users/2983f07c-b84f-4faf-9312-d17f4798fb2e```
 **Response:**
 {
     "message": "OK"

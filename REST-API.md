@@ -75,8 +75,8 @@
 ```
 ## Find user by name
 **Request**    
-```GET http://<server>:<port>/api/users/findbyname/<userName>```
-```GET http://<server>:<port>/api/users/findbyname/userName```
+```GET http://<server>:<port>/api/users/findbyname/<userName>```    
+```GET http://<server>:<port>/api/users/findbyname/userName```    
 **Response**
 ```json
 {
@@ -117,7 +117,7 @@
     "lastName": "adminLastName"
 }
 ```
-**Response:**
+**Response:**    
 ```json
 {
     "id": "01751af9-2515-496b-8931-0acaa02c39b7",
@@ -128,8 +128,8 @@
 ```
 
 ## Delete user
-```DELETE http://<server>:<port>/api/users/{userId}```
-```DELETE http://<server>:<port>/api/users/2983f07c-b84f-4faf-9312-d17f4798fb2e```
+```DELETE http://<server>:<port>/api/users/{userId}```    
+```DELETE http://<server>:<port>/api/users/2983f07c-b84f-4faf-9312-d17f4798fb2e```    
 **Response:**
 {
     "message": "OK"
@@ -138,9 +138,9 @@
 
 ## List of log files
 **Request:**
-```GET https://192.168.88.209:82/api/logs```
+```GET https://192.168.88.209:82/api/logs```    
 
-**Response:**
+**Response:**    
 
 ```json
 [
@@ -154,7 +154,7 @@
 ## Get log file
 
 **Request:**
-```GET https://<server>:<port>/api/logs/info20170603.txt```
+```GET https://<server>:<port>/api/logs/info20170603.txt```    
 
 **Response:**
 ```json
@@ -168,7 +168,7 @@
 ## Read list of connectors
 
 **Request:**
-```GET http://<server>:<port>/api/connectors```
+```GET http://<server>:<port>/api/connectors```    
 
 **Response:**
 ```JSON
@@ -224,16 +224,16 @@ Description: Write to device {devaddress} base address:{base}, new register valu
 
 **Request**
 
-```GET http://<server>:<port>/api/modbus/scan/<driver_name>/<device_address>```
+```GET http://<server>:<port>/api/modbus/scan/<driver_name>/<device_address>```    
 
-```GET http://<server>:<port>/api/modbus/scan/modbus/3```
+```GET http://<server>:<port>/api/modbus/scan/modbus/3```    
 
 # Devices
 
 ## Read all devices
 
 **Request:**
-```GET https://<server>:<port>/api/onewiredevices```
+```GET https://<server>:<port>/api/onewiredevices```    
 
 **Response:**
 ```json
@@ -287,7 +287,7 @@ Description: Write to device {devaddress} base address:{base}, new register valu
 
 **Request:**
 
-```GET http://<server>:<port>/api/folder/allitems```
+```GET http://<server>:<port>/api/folder/allitems```    
 
 **Response:**
 
@@ -310,7 +310,7 @@ Description: Write to device {devaddress} base address:{base}, new register valu
 
 **Request:**
 
-```POST http://<server>:<port>/api/folder```
+```POST http://<server>:<port>/api/folder```    
 
 Params: 
 ```json
@@ -329,7 +329,7 @@ ok
 
 Request:
 
-```GET http://<server>:<port>/api/folder/9033b8ed-4cb0-4d55-82dc-b5332aaafb71```
+```GET http://<server>:<port>/api/folder/9033b8ed-4cb0-4d55-82dc-b5332aaafb71```    
 
 **Response:**
 
@@ -382,7 +382,7 @@ Request:
 
 **Request:**
 
-```POST http://<server>:<port>/api/onewiredevices```
+```POST http://<server>:<port>/api/onewiredevices```    
 
 params:
 
@@ -407,7 +407,7 @@ params:
 
 **Request:**
 
-```POST http://<server>:<port>/api/onewiredevices/devvalue```
+```POST http://<server>:<port>/api/onewiredevices/devvalue```    
 
 Params:
 
@@ -427,7 +427,7 @@ OK
 
 **Request:**
 
-```POST http://<server>:<port>/api/onewiredevices/devvalue```
+```POST http://<server>:<port>/api/onewiredevices/devvalue```    
 
 Params:
 
@@ -512,20 +512,20 @@ Response:
 200 OK
 
 ## Update expression
-```PUT http://\<server\>:\<port\>/api/expression/<expressionid>```
-```PUT http://<server\>:\<port\>/api/expression/09cb0549-6df2-4998-8899-dfdafff303de```    
+```PUT http://\<server\>:\<port\>/api/expression/<expressionid>```    
+```PUT http://<server\>:\<port\>/api/expression/09cb0549-6df2-4998-8899-dfdafff303de```     
 Response:    
 200 OK    
 
 ## Add tag to expression    
-```PUT http://<server>:<port>/api/expression/<expressionId>/addtag/<tagId>```
+```PUT http://<server>:<port>/api/expression/<expressionId>/addtag/<tagId>```    
 
-```PUT http://<server>:<port>/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/addtag/bef36261-e600-4f96-b985-4f7b4fb79e5d```
+```PUT http://<server>:<port>/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/addtag/bef36261-e600-4f96-b985-4f7b4fb79e5d```    
 
 ## Remove tag from expression    
 ```DELETE http://<server>:<port>/api/expression/<expressionId>/removetag/<tagId>```    
 
-```DELETE http://<server>:<port>/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/removetag/bef36261-e600-4f96-b985-4f7b4fb79e5d
+```DELETE http://<server>:<port>/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/removetag/bef36261-e600-4f96-b985-4f7b4fb79e5d    
 ```
 
 
@@ -533,7 +533,7 @@ Response:
 
 One time run of expression ( until call sleep or end of expression)
 
-```GET http://<server>:<port>/api/expression/run/<id>```
+```GET http://<server>:<port>/api/expression/run/<id>```     
 
 Response: 200OK
 
@@ -546,4 +546,4 @@ BadResponse: 403
 
 All expression in directory
 
-```GET /api/expression/folder/<folderId>```
+```GET /api/expression/folder/<folderId>```     

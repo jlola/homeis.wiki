@@ -308,7 +308,7 @@ GET http://192.168.88.209:81/api/folder/allitems
 
 **Request:**
 
-POST http://192.168.88.209:81/api/folder
+POST http://\<server\>:\<port\>/api/folder
 
 Params: 
 ```json
@@ -327,7 +327,7 @@ ok
 
 Request:
 
-GET http://192.168.88.209:81/api/folder/9033b8ed-4cb0-4d55-82dc-b5332aaafb71
+GET http://\<server\>:\<port\>/api/folder/9033b8ed-4cb0-4d55-82dc-b5332aaafb71
 
 **Response:**
 
@@ -345,7 +345,7 @@ GET http://192.168.88.209:81/api/folder/9033b8ed-4cb0-4d55-82dc-b5332aaafb71
 
 **Request:**
 
-GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
+GET http://\<server\>:\<port\>/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
 
 **Response:**
 
@@ -380,7 +380,7 @@ GET http://192.168.88.209:81/api/onewiredevices/b974e7b0-9ede-4f36-8b1a-ef3350
 
 **Request:**
 
-POST http://192.168.88.209:81/api/onewiredevices/
+POST http://\<server\>:\<port\>/api/onewiredevices/
 
 params:
 
@@ -405,7 +405,7 @@ params:
 
 **Request:**
 
-POST http://192.168.88.209:81/api/onewiredevices/devvalue/
+POST http://\<server\>:\<port\>/api/onewiredevices/devvalue/
 
 Params:
 
@@ -425,7 +425,7 @@ OK
 
 **Request:**
 
-POST http://192.168.88.209:81/api/onewiredevices/devvalue/
+POST http://\<server\>:\<port\>/api/onewiredevices/devvalue/
 
 Params:
 
@@ -448,8 +448,8 @@ OK
 
 ## Get expression
 
-GET http://localhost:90/api/expression/<expressionId>
-GET http://localhost:90/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9
+GET http://\<server\>:\<port\>/api/expression/\<expressionId\>    
+GET http://\<server\>:\<port\>/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9    
 Response:    
 ```json
 {

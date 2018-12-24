@@ -470,7 +470,18 @@ POST http://192.168.88.209:81/api/expression/09cb0549-6df2-4998-8899-dfdafff303d
 Response: 
 200 OK
 
-Test expression:
+## Add tag to expression    
+PUT http://localhost:90/api/expression/<expressionId>/addtag/<tagId>
+
+PUT http://localhost:90/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/addtag/bef36261-e600-4f96-b985-4f7b4fb79e5d
+
+## Remove tag from expression    
+DELETE http://localhost:90/api/expression/<expressionId>/removetag/<tagId>    
+
+DELETE http://localhost:90/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/removetag/bef36261-e600-4f96-b985-4f7b4fb79e5d    
+
+
+##Test expression:
 
 One time run of expression ( until call sleep or end of expression)
 

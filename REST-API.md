@@ -10,7 +10,7 @@
     "sessionId": "sessionid"
 }
 ```
-**Response:**
+**Response:**    
 ```json
 {
     "sessionHash": "6a3fd2f6b2621c766a3f05ab026ab5ddbe4c370ef24def39fca1395b59e401f4"
@@ -38,11 +38,11 @@
     "newPassword": "newpassword"
 }
 ```
-## Read users
+## Read users    
 **Request:**    
 ```GET http://<server>:<port>/api/users```    
 
-**Response:**
+**Response:**    
 ```json
 [
     {
@@ -64,7 +64,7 @@
 ```GET http://<server>:<port>/api/users/<userId>```    
 ```GET http://<server>:<port>/api/users/4a9f705a-6f5f-4180-af62-f4befa790462```    
 
-**Response**
+**Response:**    
 ```json
 {
     "id": "4a9f705a-6f5f-4180-af62-f4befa790462",
@@ -74,10 +74,10 @@
 }
 ```
 ## Find user by name
-**Request**    
+**Request:**    
 ```GET http://<server>:<port>/api/users/findbyname/<userName>```    
 ```GET http://<server>:<port>/api/users/findbyname/userName```    
-**Response**
+**Response:**
 ```json
 {
     "id": "01751af9-2515-496b-8931-0acaa02c39b7",
@@ -96,7 +96,7 @@
     "lastName": "lastName"
 }
 ```
-**Response:**
+**Response:**    
 ```json
 {
     "id": "a7ed4c0d-5ece-4f5a-b67e-c64618ee5f58",
@@ -130,14 +130,14 @@
 ## Delete user
 ```DELETE http://<server>:<port>/api/users/{userId}```    
 ```DELETE http://<server>:<port>/api/users/2983f07c-b84f-4faf-9312-d17f4798fb2e```    
-**Response:**
+**Response:**    
 {
     "message": "OK"
 }
 # Logs
 
 ## List of log files
-**Request:**
+**Request:**     
 ```GET https://192.168.88.209:82/api/logs```    
 
 **Response:**    
@@ -153,10 +153,10 @@
 
 ## Get log file
 
-**Request:**
+**Request:**     
 ```GET https://<server>:<port>/api/logs/info20170603.txt```    
 
-**Response:**
+**Response:**     
 ```json
 {
     "info20170603.txt":"log text"
@@ -167,10 +167,10 @@
 
 ## Read list of connectors
 
-**Request:**
+**Request:**    
 ```GET http://<server>:<port>/api/connectors```    
 
-**Response:**
+**Response:**     
 ```JSON
 [
     {

@@ -222,16 +222,16 @@ Description: Write to device {devaddress} base address:{base}, new register valu
 
 **Request**
 
-`GET http://192.168.88.209:81/api/modbus/scan/<driver_name>/<device_address>`
+`GET http://\<server\>:\<port\>/api/modbus/scan/<driver_name>/<device_address>`
 
-GET http://192.168.88.209:81/api/modbus/scan/modbus/3
+GET http://\<server\>:\<port\>/api/modbus/scan/modbus/3
 
 # Devices
 
 ## Read all devices
 
 **Request:**
-GET https://192.168.88.209:82/api/onewiredevices
+GET https://\<server\>:\<port\>/api/onewiredevices
 
 **Response:**
 ```json
@@ -285,7 +285,7 @@ GET https://192.168.88.209:82/api/onewiredevices
 
 **Request:**
 
-GET http://192.168.88.209:81/api/folder/allitems
+GET http://\<server\>:\<port\>/api/folder/allitems
 
 **Response:**
 
@@ -488,12 +488,11 @@ Response:
 
 ```
 
-
 ## Create expression
 
-http://192.168.88.209:81/api/expression/{expressionid}/`
+http://\<server\>:\<port\>/api/expression/{expressionid}/`
 
-PUT /api/expression/09cb0549-6df2-4998-8899-dfdafff303de
+PUT http://\<server\>:\<port\>/api/expression/09cb0549-6df2-4998-8899-dfdafff303de
 
 ```json
 {
@@ -508,27 +507,27 @@ PUT /api/expression/09cb0549-6df2-4998-8899-dfdafff303de
 }
 ```
 
-POST http://192.168.88.209:81/api/expression/09cb0549-6df2-4998-8899-dfdafff303de/
+POST http://\<server\>:\<port\>/api/expression/09cb0549-6df2-4998-8899-dfdafff303de/
 
 Response: 
 200 OK
 
 ## Add tag to expression    
-PUT http://localhost:90/api/expression/\<expressionId\>/addtag/\<tagId\>    
+PUT http://\<server\>:\<port\>/api/expression/\<expressionId\>/addtag/\<tagId\>    
 
-PUT http://localhost:90/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/addtag/bef36261-e600-4f96-b985-4f7b4fb79e5d    
+PUT http://\<server\>:\<port\>/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/addtag/bef36261-e600-4f96-b985-4f7b4fb79e5d    
 
 ## Remove tag from expression    
-DELETE http://localhost:90/api/expression/\<expressionId\>/removetag/\<tagId\>    
+DELETE http://\<server\>:\<port\>/api/expression/\<expressionId\>/removetag/\<tagId\>    
 
-DELETE http://localhost:90/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/removetag/bef36261-e600-4f96-b985-4f7b4fb79e5d    
+DELETE http://\<server\>:\<port\>/api/expression/5ec689fc-70b5-4fdd-b940-eac9256517e9/removetag/bef36261-e600-4f96-b985-4f7b4fb79e5d    
 
 
 ##Test expression:
 
 One time run of expression ( until call sleep or end of expression)
 
-GET api/expression/run/{id}
+GET http://\<server\>:\<port\>/api/expression/run/{id}
 
 Response: 200OK
 

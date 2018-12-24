@@ -490,7 +490,7 @@ Response:
 
 ## Create expression
 
-http://\<server\>:\<port\>/api/expression/{expressionid}/`
+http://\<server\>:\<port\>/api/expression/<expressionid>
 
 PUT http://\<server\>:\<port\>/api/expression/09cb0549-6df2-4998-8899-dfdafff303de
 

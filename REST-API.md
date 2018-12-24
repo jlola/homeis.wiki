@@ -28,7 +28,7 @@ POST http://localhost:90/api/users/logout
 ## Change password
 
 **Request:**    
-PUT http://localhost:90/api/users/changepassword    
+```PUT http://localhost:90/api/users/changepassword```    
 ```json
 {
     "id": "f14d17b9-c8db-4962-beb5-8cde403294e3",
@@ -38,7 +38,7 @@ PUT http://localhost:90/api/users/changepassword
 ```
 ## Read users
 **Request:**    
-GET http://\<server\>:\<port\>/api/users    
+```GET http://\<server\>:\<port\>/api/users```    
 
 **Response:**
 ```json
@@ -59,7 +59,7 @@ GET http://\<server\>:\<port\>/api/users
 ```
 ## Get user
 **Request**    
-GET http://localhost:90/api/users/{userId}    
+```GET http://<server>:<port>/api/users/<userId>```
 GET http://localhost:90/api/users/4a9f705a-6f5f-4180-af62-f4befa790462    
 **Response**
 ```json
@@ -72,8 +72,8 @@ GET http://localhost:90/api/users/4a9f705a-6f5f-4180-af62-f4befa790462
 ```
 ## Find user by name
 **Request**    
-GET http://localhost:90/api/users/findbyname/ \<userName\>    
-GET http://localhost:90/api/users/findbyname/userName    
+```GET http://localhost:90/api/users/findbyname/<userName>```
+```GET http://localhost:90/api/users/findbyname/userName```
 **Response**
 ```json
 {
@@ -85,7 +85,7 @@ GET http://localhost:90/api/users/findbyname/userName
 ```
 ## Create new user
 **Request:**    
-POST http://localhost:90/api/users    
+```POST http://localhost:90/api/users```    
 ```json
 {
     "userName": "userName",
@@ -104,7 +104,7 @@ POST http://localhost:90/api/users
 ```
 ## Update user
 **Request:**    
-```PUT http://localhost:90/api/users/{userId}```    
+```PUT http://localhost:90/api/users/<userId>```    
 ```PUT http://localhost:90/api/users/01751af9-2515-496b-8931-0acaa02c39b7```    
 ```json
 {

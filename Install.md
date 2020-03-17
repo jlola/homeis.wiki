@@ -5,7 +5,21 @@
 - apt-get install libmicrohttpd-dev
 - apt-get install libz-dev
 - apt-get install libffi-dev
+- apt-get install libtool
+- git clone https://github.com/etr/libhttpserver
+- cd libhttpserver
+- make -f Makefile.cvs
+- mkdir build
+- cd build
+- ../configure
+- make
+- make install
+- cd ~
 - mkdir homeisbuild 
 - cd homeisbuild
 - git clone https://github.com/jlola/homeis
+- cd homeis
+- autoconf
+- ./configure
+- make
 - chmod +x homeisd - se homeisd executable 

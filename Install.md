@@ -5,5 +5,7 @@
 - apt-get install libmicrohttpd-dev
 - apt-get install libz-dev
 - apt-get install libffi-dev
-
+- mkdir homeisbuild 
+- cd homeisbuild
+- git clone https://github.com/jlola/homeis
 - chmod +x homeisd - se homeisd executable 

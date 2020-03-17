@@ -1,7 +1,8 @@
-1. apt-get install gdb
-2. apt-get install samba
-3. ssh-copy-id username@remote_host
-4. chmod +x homeisd - se homeisd executable
-5. apt-get install libconfig++9v5
-6. apt-get install libmicrohttpd12
-9. 
+- sudo apt-get install libxml2-dev
+- apt-get install libcurl4-openssl-dev
+- apt-get install libssl-dev
+- apt-get install libconfig++-dev
+- apt-get install libmicrohttpd-dev
+- apt-get install libz-dev
+
+- chmod +x homeisd - se homeisd executable 

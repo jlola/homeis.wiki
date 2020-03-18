@@ -8,6 +8,7 @@
 - apt-get install libffi-dev
 - apt-get install libtool
 ## 2. Build libhttpserver
+- cd ~
 - git clone https://github.com/etr/libhttpserver
 - cd libhttpserver
 - make -f Makefile.cvs

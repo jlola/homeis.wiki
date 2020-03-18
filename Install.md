@@ -1,4 +1,4 @@
-# Install packages
+1. Install packages
 - sudo apt-get install libxml2-dev
 - apt-get install libcurl4-openssl-dev
 - apt-get install libssl-dev
@@ -7,7 +7,7 @@
 - apt-get install libz-dev
 - apt-get install libffi-dev
 - apt-get install libtool
-# Build libhttpserver
+2. Build libhttpserver
 - git clone https://github.com/etr/libhttpserver
 - cd libhttpserver
 - make -f Makefile.cvs
@@ -16,7 +16,7 @@
 - ../configure
 - make
 - make install
-# Build homeis
+3. Build homeis
 - cd ~
 - mkdir homeisbuild 
 - cd homeisbuild

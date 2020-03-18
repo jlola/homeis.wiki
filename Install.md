@@ -1,12 +1,6 @@
 ## 1. Install packages
-- sudo apt-get install libxml2-dev
-- apt-get install libcurl4-openssl-dev
-- apt-get install libssl-dev
-- apt-get install libconfig++-dev
-- apt-get install libmicrohttpd-dev
-- apt-get install libz-dev
-- apt-get install libffi-dev
-- apt-get install libtool
+- sudo apt-get install libxml2-dev  libcurl4-openssl-dev libssl-dev libconfig++-dev libmicrohttpd-dev libz-dev libffi-dev libtool
+
 ## 2. Build libhttpserver
 - cd ~
 - git clone https://github.com/etr/libhttpserver

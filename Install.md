@@ -22,4 +22,8 @@
 - autoconf
 - ./configure
 - make
+- cd ~
+- mkdir homeis
+- cp homeisbuild/src/homeis homeisd
+- cd homeis
 - chmod +x homeisd - se homeisd executable 

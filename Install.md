@@ -30,4 +30,4 @@
 - mkdir homeis
 - cp homeisbuild/src/homeis homeisd
 - cd homeis
-- chmod +x homeisd - se homeisd executable 
+- chmod +x homeisd #set homeisd executable 

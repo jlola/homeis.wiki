@@ -23,7 +23,7 @@
 ## 4. Install service
 - cd ~
 - mkdir homeis
-- cp homeisbuild/src/homeis homeisd
+- cp homeisbuild/src/homeisd homeis/homeisd
 - cd homeis
 - chmod +x homeisd #set homeisd executable 
 - create systemd service

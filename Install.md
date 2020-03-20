@@ -17,8 +17,7 @@
 - cd homeisbuild
 - git clone https://github.com/jlola/homeis
 - cd homeis
-- libtoolize 
-- autoconf
+- autoreconf -fiv
 - ./configure
 - make
 ## 4. Install service

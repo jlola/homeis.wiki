@@ -17,6 +17,7 @@
 - cd homeisbuild
 - git clone https://github.com/jlola/homeis
 - cd homeis
+- libtoolize 
 - autoconf
 - ./configure
 - make

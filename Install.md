@@ -26,5 +26,6 @@
 - cp homeisbuild/src/homeisd homeis/homeisd
 - cd homeis
 - chmod +x homeisd #set homeisd executable 
-- create systemd service
-- register to autostart
+- edit path to executable in file ~/homeisbuild/homeis/homeis.service
+- cp ~/homeisbuild/homeis/homeis.service /etc/systemd/system
+- register to autostart: systemctl enable homeis.service

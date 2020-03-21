@@ -23,7 +23,7 @@
 ## 4. Install service
 - cd ~
 - mkdir homeis
-- cp homeisbuild/src/homeisd homeis/homeisd
+- cp homeisbuild/homeis/src/homeisd homeis/homeisd
 - cd homeis
 - chmod +x homeisd #set homeisd executable 
 - edit path to executable in file ~/homeisbuild/homeis/homeis.service
